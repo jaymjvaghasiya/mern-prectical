@@ -1,0 +1,60 @@
+.navbar {
+    /* border: 1px solid black; */
+    padding: 0.7rem 3rem;
+    background-color: #f8f9fa;
+}
+
+.nav1 {
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+}
+
+.navbar-mobile {
+    display: none;
+}
+
+@media(min-width: 340px) and (max-width: 640px) {
+    .navbar {
+        display: none;
+    }
+
+    .navbar-mobile {
+        display: block;
+    }
+
+    .navbar-mobile {
+        /* border: 1px solid black; */
+        padding: 0.4rem 1.2rem;
+        background-color: #f8f9fa;
+    }
+
+    .home {
+        font-size: 1.5rem;
+    }
+
+    .outer-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .right-nav {
+        /* border: 1px solid black; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* gap: -1rem; */
+    }
+
+    .cart {
+        /* border: 1px solid black; */
+        padding: 0;
+    }
+
+    .logout {
+        border: none;
+        padding: 0;
+        font-size: 1.5rem;
+    }
+}

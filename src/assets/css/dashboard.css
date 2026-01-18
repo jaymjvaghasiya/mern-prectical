@@ -1,0 +1,281 @@
+.dashboard {
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 0.5rem;
+    padding: 0.5rem;
+}
+
+.dashboard .card {
+    width: 100% !important;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.dashboard .card img {
+    width: 18%;
+}
+
+.create-product {
+    /* border: 1px solid black; */
+    margin: 1em;
+    display: flex;
+    justify-content: end;
+}
+
+.product-btn {
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: flex-start;
+    gap: 0.5em;
+}
+
+.add-product {
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+}
+
+.price-data {
+    display: flex;
+    gap: 0.8rem;
+    align-items: baseline;
+    /* border: 1px solid black; */
+}
+
+.p-discount-price {
+    font-size: 1.2rem;
+    font-weight: bolder;
+    color: blue;
+    line-height: 1;
+    /* border: 1px solid black; */
+}
+
+.p-price {
+    text-decoration: line-through;
+    line-height: 1;
+    /* border: 1px solid black; */
+}
+
+.p-discount-per {
+    font-size: 0.9rem;
+    line-height: 1;
+    /* border: 1px solid black; */
+    color: green;
+}
+
+.cart {
+    /* border: 1px solid black; */
+    margin-right: 1em;
+    font-size: 1.5em;
+    color: black;
+}
+
+.cartitem {
+    height: 20px;
+    position: absolute;
+    top: 3px;
+    margin-left: 17px;
+    padding: 0 4px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    width: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.8em;
+}
+
+.product-thumbnail {
+    width: 100%;
+}
+
+.p-name {
+    border: none;
+    background-color: white;
+    font-weight: bold;
+    font-size: 1.3em;
+    margin: 0;
+    text-decoration: none;
+}
+
+.p-name:hover {
+    color: blue;
+}
+
+.product-cat {
+    display: block;
+    font-size: 0.8em;
+}
+
+.cart-btn {
+    /* border: 1px solid black; */
+    border-radius: 50px;
+    background-color: navy;
+    font-weight: bold;
+}
+
+.pt {
+    margin: auto;
+    margin-top: 15rem;
+    font-size: 1.5rem;
+    color: gray;
+}
+
+.product-btn-group>.btn-group button {
+    font-weight: bold;
+    font-size: 1rem;
+    border: 1px solid #e0e0e0;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.finaltotal {
+    /* border: 1px solid black; */
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    margin-left: 2rem;
+}
+
+.tbl-label {
+    width: 16rem;
+}
+
+.finalAmount {
+    color: blue;
+}
+
+.savingAmount {
+    font-size: 1.2rem;
+    color: green;
+    font-weight: bold;
+}
+
+.pagination {
+    /* border: 1px solid black; */
+    justify-content: center;
+}
+
+.page-link {
+    color: black;
+}
+
+.all-categories {
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: flex-end;
+}
+
+.product-category {
+    /* border: 1px solid black; */
+    width: 20rem;
+}
+
+.price {
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.place-order-btn {
+    margin: 1rem;
+}
+
+.place-order-btn button {
+    border: none;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0.3rem 1rem;
+}
+
+@media(min-width: 340px) and (max-width: 760px) {
+
+    .p-name {
+        border: none;
+        background-color: white;
+        text-align: start;
+        font-weight: bold;
+        font-size: 0.8rem;
+        margin: 0;
+    }
+
+    .p-description {
+        font-size: 0.7rem;
+    }
+
+    .price-data {
+        gap: 0.3rem;
+    }
+
+    .p-discount-price {
+        font-size: 0.9rem;
+    }
+
+    .p-price {
+        font-size: 0.6rem;
+    }
+
+    .p-discount-per {
+        font-size: 0.6rem;
+    }
+
+    .cart-btn {
+        font-size: 0.7rem;
+    }
+
+    .dashboard .card img {
+        width: 45%;
+        height: 55%;
+        align-self: center;
+    }
+
+    .pt {
+        margin-top: 15rem;
+        font-size: 1.2rem;
+    }
+
+    .cartitem {
+        width: 25px;
+        font-size: 0.9rem;
+    }
+
+    .tbl-label {
+        width: 12rem;
+    }
+
+    .finaltotal {
+        /* border: 1px solid black; */
+        font-size: 1rem;
+    }
+
+    .savingAmount {
+        font-size: 0.9rem;
+    }
+
+    .price {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1025px) {
+
+    .dashboard .card img {
+        width: 25%;
+        align-self: center;
+    }
+
+    .p-description {
+        font-size: 0.8rem;
+    }
+}
